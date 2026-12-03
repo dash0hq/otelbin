@@ -10,7 +10,7 @@ import { type Metadata } from "next";
 import { Dash0 } from "~/components/Dash0";
 import { TooltipProvider } from "~/components/tooltip";
 import { Toaster } from "~/components/toaster";
-import { dark } from "@clerk/themes";
+import { dark } from "@clerk/ui/themes";
 import { Inter } from "next/font/google";
 import { cn } from "~/lib/utils";
 
@@ -26,7 +26,7 @@ export default function RootLayout({ children }: PropsWithChildren) {
 		<ClerkProvider
 			afterSignOutUrl="/restore"
 			appearance={{
-				baseTheme: dark,
+				theme: dark,
 				variables: {
 					colorPrimary: "#6366f1",
 				},
