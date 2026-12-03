@@ -21,7 +21,7 @@
 		"@clerk/nextjs": "^7.10.10",
 		"@clerk/ui": "^1.46.0",
 		"@dagrejs/dagre": "^3.1.4",
-		"@dash0hq/sdk-web": "^0.6.1",
+		"@dash0/sdk-web": "^0.35.2",
 		"@jest/globals": "^30.3.0",
 		"@monaco-editor/react": "^4.7.0",
 		"@radix-ui/react-accordion": "^1.1.2",
