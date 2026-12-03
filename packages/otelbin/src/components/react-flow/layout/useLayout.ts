@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2023 Dash0 Inc.
 // SPDX-License-Identifier: Apache-2.0
 
-import Dagre from "@dagrejs/dagre";
+import Dagre, { type Graph } from "@dagrejs/dagre";
 import { useMemo } from "react";
 import { type Node, type Edge } from "reactflow";
 import { getSimpleCycles } from "./getSimpleCycles";
@@ -82,7 +82,7 @@ function layoutEdgesWithCycles({
 }: {
 	layoutedPipelineNodes: Node[];
 	edges: Edge[];
-	g: Dagre.graphlib.Graph;
+	g: Graph;
 }) {
 	const padding = 30;
 
