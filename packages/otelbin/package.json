@@ -20,7 +20,7 @@
 	"dependencies": {
 		"@clerk/nextjs": "^7.10.10",
 		"@clerk/ui": "^1.46.0",
-		"@dagrejs/dagre": "^1.0.4",
+		"@dagrejs/dagre": "^3.1.4",
 		"@dash0hq/sdk-web": "^0.6.1",
 		"@jest/globals": "^30.3.0",
 		"@monaco-editor/react": "^4.7.0",

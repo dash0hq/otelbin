@@ -3,7 +3,7 @@
 
 import { describe, expect, it } from "@jest/globals";
 
-import dagre from "@dagrejs/dagre";
+import dagre, { type Graph } from "@dagrejs/dagre";
 import { getSimpleCycles, johnsonSimpleCycles } from "./getSimpleCycles";
 
 describe("getSimpleCycles", () => {
@@ -109,7 +109,7 @@ describe("getSimpleCycles", () => {
 	});
 });
 
-function buildGraph(edges: [string, string][]): dagre.graphlib.Graph {
+function buildGraph(edges: [string, string][]): Graph {
 	const g = new dagre.graphlib.Graph({ directed: true });
 
 	edges.forEach((edge) => {
