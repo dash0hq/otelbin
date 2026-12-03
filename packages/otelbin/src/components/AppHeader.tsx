@@ -4,7 +4,7 @@
 import Logo from "./assets/svg/otelbin_logo_white.svg";
 import { LogIn } from "lucide-react";
 import { Share } from "~/components/share/Share";
-import { SignedIn, SignedOut, SignInButton, UserButton } from "@clerk/nextjs";
+import { Show, SignInButton, UserButton } from "@clerk/nextjs";
 import { Button } from "~/components/button";
 import ValidationType from "./validation-type/ValidationType";
 
@@ -24,7 +24,7 @@ export default function AppHeader() {
 			<div className="flex gap-x-2">
 				<Share />
 
-				<SignedIn>
+				<Show when="signed-in">
 					<UserButton
 						appearance={{
 							elements: {
@@ -32,14 +32,14 @@ export default function AppHeader() {
 							},
 						}}
 					/>
-				</SignedIn>
-				<SignedOut>
+				</Show>
+				<Show when="signed-out">
 					<SignInButton mode="modal" forceRedirectUrl="/restore">
 						<Button size="xs">
 							<LogIn />
 						</Button>
 					</SignInButton>
-				</SignedOut>
+				</Show>
 			</div>
 		</div>
 	);
