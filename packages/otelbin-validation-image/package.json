@@ -51,7 +51,6 @@
 		"@opentelemetry/sdk-metrics": "^2.12.1",
 		"@opentelemetry/sdk-trace-base": "^2.12.1",
 		"@opentelemetry/sdk-trace-node": "^2.12.1",
-		"aws-lambda": "^1.0.7",
 		"js-yaml": "^4.3.1"
 	}
 }

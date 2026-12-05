@@ -3,7 +3,7 @@
 
 "use client";
 
-import { init } from "@dash0hq/sdk-web";
+import { init } from "@dash0/sdk-web";
 import { useEffect } from "react";
 
 export function Dash0() {

@@ -3,7 +3,7 @@ const project = new awscdk.AwsCdkTypeScriptApp({
   cdkVersion: '2.99.1',
   defaultReleaseBranch: 'main',
   name: 'otelbin-validation',
-  deps: ['@aws-sdk/client-cloudwatch-logs', 'aws-lambda'],
+  deps: ['@aws-sdk/client-cloudwatch-logs'],
   devDeps: ['@jest/globals', '@types/aws-lambda', 'axios', 'esbuild', 'jest-circus'],
   github: false, // Skip GitHub integration, as this CDK app is not in the repo's root
   packageManager: 'npm',
