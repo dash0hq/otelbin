@@ -19,7 +19,7 @@
 	},
 	"dependencies": {
 		"@clerk/nextjs": "^7.10.10",
-		"@clerk/ui": "^1.46.0",
+		"@clerk/ui": "^1.48.0",
 		"@dagrejs/dagre": "^3.1.4",
 		"@dash0/sdk-web": "^0.35.2",
 		"@jest/globals": "^30.3.0",
